@@ -5,5 +5,5 @@ import react from "@vitejs/plugin-react";
 // Se usares um domínio personalizado (ex.: yelusitech.com), usa base: "/".
 export default defineConfig({
   plugins: [react()],
-  base: "/yelusi-tech-portfolio/",
+  base: "/yelusi-tech/",
 });
